@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "server-checks",
+  "description": "Service health and TLS/SSL certificate expiry checks",
+  "requires": {
+    "cockpit": "270"
+  },
+  "menu": {
+    "tools": {
+      "label": "Server Checks",
+      "path": "index.html",
+      "order": 90
+    }
+  }
+}
